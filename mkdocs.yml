@@ -1,10 +1,10 @@
-site_name: ¿ªÔ´Èí¼ş¿ª·¢¿Î³ÌÎÄµµ
-site_description: »ùÓÚMkDocs¹¹½¨µÄ¿Î³ÌÊµ¼ùÍøÕ¾
+site_name: å¼€æºè½¯ä»¶å¼€å‘è¯¾ç¨‹æ–‡æ¡£
+site_description: åŸºäºMkDocsæ„å»ºçš„è¯¾ç¨‹å®è·µç½‘ç«™
 theme:
   name: material
 
-nav:
-  - Ê×Ò³: index.md
-  - ¹ØÓÚ: about.md
-  - Ö¸ÄÏ: guide.md
-  - API: api.md
+  nav:
+    -é¦–é¡µï¼šindex.md
+    -å…³äºï¼šabout.md
+    -æŒ‡å—ï¼šguide.md
+    -API: api.md
